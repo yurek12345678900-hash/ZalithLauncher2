@@ -55,7 +55,7 @@
     <string name="days_ago">%d gün önce</string>
     <string name="months_ago">%d ay önce</string>
     <string name="years_ago">%d yıl önce</string>
-    <string name="launcher_version_debug_warning">%s\'nin test sürümünü kullanıyorsunuz! Bu sürüm kararsız olabilir ve öncelikli olarak özellik testi ve erken erişim amaçlıdır. Uzun süreli kullanım için önerilmez! Herhangi bir sorunla karşılaşırsanız, Lütfen bunları GitHub üzerinden bize bildirin, en kısa sürede yanıtlayalım.</string>
+    <string name="launcher_version_debug_warning">%s\'Lazanya Launcher, Zalith Launcher 2 tabanlı resmi olmayan değiştirilmiş bir sürümdür.</string>
     <string name="launcher_version_debug_warning_cant_close">Bu uyarı kapatılamaz</string>
     <string name="theme_color_dynamic">Dinamik (Android 12+)</string>
     <string name="theme_color_embermire">Embermire Rengi</string>
